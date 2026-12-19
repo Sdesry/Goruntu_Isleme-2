@@ -1,0 +1,6 @@
+kind,sequence,frame,method,st_ids,object_ids,x,y,size
+merge,01,11,B,8 9,22,794,650,161
+split,01,10,A,2,7 8,156,42,117
+extra,02,11,B,,1,118,47,116
+miss,02,16,A,13,,761,176,131
+wrong,02,12,B,5,9,579,204,123

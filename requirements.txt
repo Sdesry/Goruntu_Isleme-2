@@ -1,0 +1,14 @@
+# Python 3.12. main.ipynb için sınanmış analiz ortamı
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+scikit-image==0.26.0
+opencv-python-headless==5.1.0.95
+matplotlib==3.10.8
+Pillow==13.0.0
+nbformat>=5.10,<6
+ipykernel>=6
+jupyterlab>=4,<5
+# UNet_Starter.ipynb ayrıca PyTorch gerektirir.
+# Eğitim ortamı: Google Colab, Tesla T4, torch 2.14.1+cu130.
+# Colab'daki mevcut GPU paketini koruyun. Ayrıntılar README.md içindedir.

@@ -1,0 +1,4 @@
+model,train0,train1,train_frames0,train_frames1,n0,n1,frames0,frames1,balanced_accuracy,f1,accuracy,precision,recall
+A,0,46,0,11,0,11,0,1,NA,NA,NA,NA,NA
+B,0,91,0,11,1,22,1,1,NA,NA,NA,NA,NA
+GT,8,91,4,11,19,22,11,1,0.85645933014354,0.85714285714286,0.85365853658537,0.9,0.81818181818182
