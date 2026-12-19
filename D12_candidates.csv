@@ -1,0 +1,7 @@
+method,source,dimension,n0,n1,accuracy,balanced_accuracy,precision,recall,f1,coverage,true0_pred0,true0_pred1,true0_none,true1_pred0,true1_pred1,true1_none
+A,D08,10,16,16,1,1,1,1,1,1,16,0,0,0,16,0
+A,D09,5,16,16,1,1,1,1,1,1,16,0,0,0,16,0
+A,D10,3,16,16,1,1,1,1,1,1,16,0,0,0,16,0
+B,D08,10,16,16,1,1,1,1,1,1,16,0,0,0,16,0
+B,D09,5,16,16,1,1,1,1,1,1,16,0,0,0,16,0
+B,D10,3,16,16,1,1,1,1,1,1,16,0,0,0,16,0

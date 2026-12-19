@@ -1,0 +1,2854 @@
+{
+  "seed": 31040,
+  "dataset": "Fluo-N2DH-GOWT1",
+  "url": "https://data.celltrackingchallenge.net/training-datasets/Fluo-N2DH-GOWT1.zip",
+  "labels": {
+    "01": 0,
+    "02": 1
+  },
+  "blocks": {
+    "test": [
+      0,
+      16
+    ],
+    "val": [
+      22,
+      37
+    ],
+    "train": [
+      43,
+      91
+    ],
+    "buffer": [
+      [
+        17,
+        21
+      ],
+      [
+        38,
+        42
+      ]
+    ]
+  },
+  "raw_range": [
+    0,
+    255
+  ],
+  "hist_bins": 256,
+  "glcm_levels": 32,
+  "distance": 1,
+  "angles": [
+    0,
+    45,
+    90,
+    135
+  ],
+  "connectivity": 8,
+  "perimeter": "regionprops.perimeter",
+  "ddof": 0,
+  "class_sample_ddof": 1,
+  "skew_bias": false,
+  "kurtosis_bias": false,
+  "kurtosis_fisher": true,
+  "method_A": "E18",
+  "visual_display": "train range, shared linear scale",
+  "visual_seed": 31040,
+  "A": {
+    "id": "E18",
+    "normalization": "per-frame minmax uint8 round",
+    "clahe_clip": 2.0,
+    "grid": [
+      8,
+      8
+    ],
+    "gaussian": [
+      3,
+      3
+    ],
+    "sigma": 0,
+    "threshold": "Otsu",
+    "morph": [
+      "open",
+      "close"
+    ],
+    "kernel": "ellipse 3x3",
+    "iterations": 1,
+    "connectivity": 8,
+    "min_area": 20,
+    "watershed": false,
+    "border": "retain",
+    "irregular": "retain",
+    "opencv": "5.1.0",
+    "threads": 1,
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "cpu": "x86_64",
+    "numpy": "2.4.6"
+  },
+  "B": {
+    "training": {
+      "hardware": "Tesla T4",
+      "seed": 31040,
+      "pilot": false,
+      "train": [
+        [
+          "01",
+          43
+        ],
+        [
+          "01",
+          44
+        ],
+        [
+          "01",
+          45
+        ],
+        [
+          "01",
+          46
+        ],
+        [
+          "01",
+          47
+        ],
+        [
+          "01",
+          48
+        ],
+        [
+          "01",
+          49
+        ],
+        [
+          "01",
+          50
+        ],
+        [
+          "01",
+          51
+        ],
+        [
+          "01",
+          52
+        ],
+        [
+          "01",
+          53
+        ],
+        [
+          "01",
+          54
+        ],
+        [
+          "01",
+          55
+        ],
+        [
+          "01",
+          56
+        ],
+        [
+          "01",
+          57
+        ],
+        [
+          "01",
+          58
+        ],
+        [
+          "01",
+          59
+        ],
+        [
+          "01",
+          60
+        ],
+        [
+          "01",
+          61
+        ],
+        [
+          "01",
+          62
+        ],
+        [
+          "01",
+          63
+        ],
+        [
+          "01",
+          64
+        ],
+        [
+          "01",
+          65
+        ],
+        [
+          "01",
+          66
+        ],
+        [
+          "01",
+          67
+        ],
+        [
+          "01",
+          68
+        ],
+        [
+          "01",
+          69
+        ],
+        [
+          "01",
+          70
+        ],
+        [
+          "01",
+          71
+        ],
+        [
+          "01",
+          72
+        ],
+        [
+          "01",
+          73
+        ],
+        [
+          "01",
+          74
+        ],
+        [
+          "01",
+          75
+        ],
+        [
+          "01",
+          76
+        ],
+        [
+          "01",
+          77
+        ],
+        [
+          "01",
+          78
+        ],
+        [
+          "01",
+          79
+        ],
+        [
+          "01",
+          80
+        ],
+        [
+          "01",
+          81
+        ],
+        [
+          "01",
+          82
+        ],
+        [
+          "01",
+          83
+        ],
+        [
+          "01",
+          84
+        ],
+        [
+          "01",
+          85
+        ],
+        [
+          "01",
+          86
+        ],
+        [
+          "01",
+          87
+        ],
+        [
+          "01",
+          88
+        ],
+        [
+          "01",
+          89
+        ],
+        [
+          "01",
+          90
+        ],
+        [
+          "01",
+          91
+        ],
+        [
+          "02",
+          43
+        ],
+        [
+          "02",
+          44
+        ],
+        [
+          "02",
+          45
+        ],
+        [
+          "02",
+          46
+        ],
+        [
+          "02",
+          47
+        ],
+        [
+          "02",
+          48
+        ],
+        [
+          "02",
+          49
+        ],
+        [
+          "02",
+          50
+        ],
+        [
+          "02",
+          51
+        ],
+        [
+          "02",
+          52
+        ],
+        [
+          "02",
+          53
+        ],
+        [
+          "02",
+          54
+        ],
+        [
+          "02",
+          55
+        ],
+        [
+          "02",
+          56
+        ],
+        [
+          "02",
+          57
+        ],
+        [
+          "02",
+          58
+        ],
+        [
+          "02",
+          59
+        ],
+        [
+          "02",
+          60
+        ],
+        [
+          "02",
+          61
+        ],
+        [
+          "02",
+          62
+        ],
+        [
+          "02",
+          63
+        ],
+        [
+          "02",
+          64
+        ],
+        [
+          "02",
+          65
+        ],
+        [
+          "02",
+          66
+        ],
+        [
+          "02",
+          67
+        ],
+        [
+          "02",
+          68
+        ],
+        [
+          "02",
+          69
+        ],
+        [
+          "02",
+          70
+        ],
+        [
+          "02",
+          71
+        ],
+        [
+          "02",
+          72
+        ],
+        [
+          "02",
+          73
+        ],
+        [
+          "02",
+          74
+        ],
+        [
+          "02",
+          75
+        ],
+        [
+          "02",
+          76
+        ],
+        [
+          "02",
+          77
+        ],
+        [
+          "02",
+          78
+        ],
+        [
+          "02",
+          79
+        ],
+        [
+          "02",
+          80
+        ],
+        [
+          "02",
+          81
+        ],
+        [
+          "02",
+          82
+        ],
+        [
+          "02",
+          83
+        ],
+        [
+          "02",
+          84
+        ],
+        [
+          "02",
+          85
+        ],
+        [
+          "02",
+          86
+        ],
+        [
+          "02",
+          87
+        ],
+        [
+          "02",
+          88
+        ],
+        [
+          "02",
+          89
+        ],
+        [
+          "02",
+          90
+        ],
+        [
+          "02",
+          91
+        ]
+      ],
+      "val": [
+        [
+          "01",
+          22
+        ],
+        [
+          "01",
+          23
+        ],
+        [
+          "01",
+          24
+        ],
+        [
+          "01",
+          25
+        ],
+        [
+          "01",
+          26
+        ],
+        [
+          "01",
+          27
+        ],
+        [
+          "01",
+          28
+        ],
+        [
+          "01",
+          29
+        ],
+        [
+          "01",
+          30
+        ],
+        [
+          "01",
+          31
+        ],
+        [
+          "01",
+          32
+        ],
+        [
+          "01",
+          33
+        ],
+        [
+          "01",
+          34
+        ],
+        [
+          "01",
+          35
+        ],
+        [
+          "01",
+          36
+        ],
+        [
+          "01",
+          37
+        ],
+        [
+          "02",
+          22
+        ],
+        [
+          "02",
+          23
+        ],
+        [
+          "02",
+          24
+        ],
+        [
+          "02",
+          25
+        ],
+        [
+          "02",
+          26
+        ],
+        [
+          "02",
+          27
+        ],
+        [
+          "02",
+          28
+        ],
+        [
+          "02",
+          29
+        ],
+        [
+          "02",
+          30
+        ],
+        [
+          "02",
+          31
+        ],
+        [
+          "02",
+          32
+        ],
+        [
+          "02",
+          33
+        ],
+        [
+          "02",
+          34
+        ],
+        [
+          "02",
+          35
+        ],
+        [
+          "02",
+          36
+        ],
+        [
+          "02",
+          37
+        ]
+      ],
+      "patch": 256,
+      "batch": 8,
+      "max_epochs": 30,
+      "patience": 5,
+      "lr": 0.001,
+      "threshold": 0.5,
+      "lo": 0,
+      "hi": 255,
+      "torch": "2.14.1+cu130",
+      "device": "cuda",
+      "best_epoch": 11,
+      "val_dice": 0.9634483085047928,
+      "reference": "ST",
+      "seconds": 408.29
+    },
+    "min_area": 20,
+    "connectivity": 8,
+    "border": "retain",
+    "irregular": "retain",
+    "watershed": false,
+    "post_platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "opencv": "5.1.0",
+    "post_threads": 1,
+    "timing": "GPU inference including preprocessing + separately timed CPU postprocessing, excluding IO"
+  },
+  "features": {
+    "intensity": [
+      "mean",
+      "median",
+      "std",
+      "minimum",
+      "maximum",
+      "skewness",
+      "kurtosis",
+      "entropy"
+    ],
+    "shape": [
+      "area",
+      "perimeter",
+      "circularity",
+      "eccentricity",
+      "solidity",
+      "major_axis",
+      "minor_axis",
+      "axis_ratio"
+    ],
+    "texture": [
+      "contrast",
+      "dissimilarity",
+      "homogeneity",
+      "energy",
+      "asm",
+      "correlation",
+      "joint_entropy",
+      "max_probability"
+    ]
+  },
+  "measurement": {
+    "versions": {
+      "scipy": "1.17.0",
+      "skimage": "0.26.0",
+      "numpy": "2.3.5",
+      "opencv": "5.1.0",
+      "pandas": "2.2.3"
+    },
+    "glcm": "symmetric normalized; equal mean over valid directions per statistic",
+    "offsets_dy_dx": [
+      [
+        0,
+        1
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        -1,
+        -1
+      ]
+    ],
+    "offset_rule": "multiply both components by distance",
+    "development_sample": [
+      [
+        "01",
+        43
+      ],
+      [
+        "01",
+        65
+      ],
+      [
+        "01",
+        86
+      ],
+      [
+        "01",
+        89
+      ],
+      [
+        "02",
+        48
+      ],
+      [
+        "02",
+        51
+      ],
+      [
+        "02",
+        69
+      ],
+      [
+        "02",
+        81
+      ]
+    ],
+    "frame_summary": "valid values only, population std, NA when empty",
+    "D07_CLAHE": {
+      "clipLimit": 2.0,
+      "tileGridSize": [
+        8,
+        8
+      ]
+    },
+    "extra": "D15: shape from cells + D15 texture. D07 variants: shape from cells + corresponding 16 features."
+  },
+  "frame_features": [
+    "mean_mean",
+    "median_mean",
+    "std_mean",
+    "minimum_mean",
+    "maximum_mean",
+    "skewness_mean",
+    "kurtosis_mean",
+    "entropy_mean",
+    "area_mean",
+    "perimeter_mean",
+    "circularity_mean",
+    "eccentricity_mean",
+    "solidity_mean",
+    "major_axis_mean",
+    "minor_axis_mean",
+    "axis_ratio_mean",
+    "contrast_mean",
+    "dissimilarity_mean",
+    "homogeneity_mean",
+    "energy_mean",
+    "asm_mean",
+    "correlation_mean",
+    "joint_entropy_mean",
+    "max_probability_mean",
+    "mean_std",
+    "median_std",
+    "std_std",
+    "minimum_std",
+    "maximum_std",
+    "skewness_std",
+    "kurtosis_std",
+    "entropy_std",
+    "area_std",
+    "perimeter_std",
+    "circularity_std",
+    "eccentricity_std",
+    "solidity_std",
+    "major_axis_std",
+    "minor_axis_std",
+    "axis_ratio_std",
+    "contrast_std",
+    "dissimilarity_std",
+    "homogeneity_std",
+    "energy_std",
+    "asm_std",
+    "correlation_std",
+    "joint_entropy_std",
+    "max_probability_std",
+    "mean_median",
+    "median_median",
+    "std_median",
+    "minimum_median",
+    "maximum_median",
+    "skewness_median",
+    "kurtosis_median",
+    "entropy_median",
+    "area_median",
+    "perimeter_median",
+    "circularity_median",
+    "eccentricity_median",
+    "solidity_median",
+    "major_axis_median",
+    "minor_axis_median",
+    "axis_ratio_median",
+    "contrast_median",
+    "dissimilarity_median",
+    "homogeneity_median",
+    "energy_median",
+    "asm_median",
+    "correlation_median",
+    "joint_entropy_median",
+    "max_probability_median"
+  ],
+  "selection": {
+    "fit": "train",
+    "imputation": "global development median per method and unit",
+    "epsilon": 1e-12,
+    "sd_class_ddof": 1,
+    "sd_z_ddof": 0,
+    "abs_spearman_threshold": 0.9,
+    "ties": "source column order",
+    "lists": {
+      "A": {
+        "cells": {
+          "10": [
+            "homogeneity",
+            "mean",
+            "maximum",
+            "minimum",
+            "minor_axis",
+            "correlation",
+            "eccentricity",
+            "circularity",
+            "solidity",
+            "kurtosis"
+          ],
+          "5": [
+            "homogeneity",
+            "mean",
+            "maximum",
+            "minimum",
+            "minor_axis"
+          ],
+          "3": [
+            "homogeneity",
+            "mean",
+            "maximum"
+          ],
+          "1": [
+            "homogeneity"
+          ]
+        },
+        "frames": {
+          "10": [
+            "median_mean",
+            "asm_median",
+            "maximum_median",
+            "max_probability_std",
+            "maximum_std",
+            "correlation_median",
+            "major_axis_median",
+            "axis_ratio_median",
+            "minimum_mean",
+            "dissimilarity_std"
+          ],
+          "5": [
+            "median_mean",
+            "asm_median",
+            "maximum_median",
+            "max_probability_std",
+            "maximum_std"
+          ],
+          "3": [
+            "median_mean",
+            "asm_median",
+            "maximum_median"
+          ],
+          "1": [
+            "median_mean"
+          ]
+        }
+      },
+      "B": {
+        "cells": {
+          "10": [
+            "homogeneity",
+            "skewness",
+            "kurtosis",
+            "solidity",
+            "circularity",
+            "minor_axis",
+            "eccentricity",
+            "minimum",
+            "perimeter",
+            "major_axis"
+          ],
+          "5": [
+            "homogeneity",
+            "skewness",
+            "kurtosis",
+            "solidity",
+            "circularity"
+          ],
+          "3": [
+            "homogeneity",
+            "skewness",
+            "kurtosis"
+          ],
+          "1": [
+            "homogeneity"
+          ]
+        },
+        "frames": {
+          "10": [
+            "energy_median",
+            "homogeneity_mean",
+            "median_std",
+            "skewness_mean",
+            "skewness_median",
+            "kurtosis_median",
+            "area_std",
+            "correlation_std",
+            "eccentricity_median",
+            "minor_axis_median"
+          ],
+          "5": [
+            "energy_median",
+            "homogeneity_mean",
+            "median_std",
+            "skewness_mean",
+            "skewness_median"
+          ],
+          "3": [
+            "energy_median",
+            "homogeneity_mean",
+            "median_std"
+          ],
+          "1": [
+            "energy_median"
+          ]
+        }
+      }
+    },
+    "active_columns": {
+      "A": {
+        "cells": [
+          "mean",
+          "median",
+          "std",
+          "minimum",
+          "maximum",
+          "skewness",
+          "kurtosis",
+          "entropy",
+          "area",
+          "perimeter",
+          "circularity",
+          "eccentricity",
+          "solidity",
+          "major_axis",
+          "minor_axis",
+          "axis_ratio",
+          "contrast",
+          "dissimilarity",
+          "homogeneity",
+          "energy",
+          "asm",
+          "correlation",
+          "joint_entropy",
+          "max_probability"
+        ],
+        "frames": [
+          "mean_mean",
+          "median_mean",
+          "std_mean",
+          "minimum_mean",
+          "maximum_mean",
+          "skewness_mean",
+          "kurtosis_mean",
+          "entropy_mean",
+          "area_mean",
+          "perimeter_mean",
+          "circularity_mean",
+          "eccentricity_mean",
+          "solidity_mean",
+          "major_axis_mean",
+          "minor_axis_mean",
+          "axis_ratio_mean",
+          "contrast_mean",
+          "dissimilarity_mean",
+          "homogeneity_mean",
+          "energy_mean",
+          "asm_mean",
+          "correlation_mean",
+          "joint_entropy_mean",
+          "max_probability_mean",
+          "mean_std",
+          "median_std",
+          "std_std",
+          "minimum_std",
+          "maximum_std",
+          "skewness_std",
+          "kurtosis_std",
+          "entropy_std",
+          "area_std",
+          "perimeter_std",
+          "circularity_std",
+          "eccentricity_std",
+          "solidity_std",
+          "major_axis_std",
+          "minor_axis_std",
+          "axis_ratio_std",
+          "contrast_std",
+          "dissimilarity_std",
+          "homogeneity_std",
+          "energy_std",
+          "asm_std",
+          "correlation_std",
+          "joint_entropy_std",
+          "max_probability_std",
+          "mean_median",
+          "median_median",
+          "std_median",
+          "minimum_median",
+          "maximum_median",
+          "skewness_median",
+          "kurtosis_median",
+          "entropy_median",
+          "area_median",
+          "perimeter_median",
+          "circularity_median",
+          "eccentricity_median",
+          "solidity_median",
+          "major_axis_median",
+          "minor_axis_median",
+          "axis_ratio_median",
+          "contrast_median",
+          "dissimilarity_median",
+          "homogeneity_median",
+          "energy_median",
+          "asm_median",
+          "correlation_median",
+          "joint_entropy_median",
+          "max_probability_median"
+        ]
+      },
+      "B": {
+        "cells": [
+          "mean",
+          "median",
+          "std",
+          "minimum",
+          "maximum",
+          "skewness",
+          "kurtosis",
+          "entropy",
+          "area",
+          "perimeter",
+          "circularity",
+          "eccentricity",
+          "solidity",
+          "major_axis",
+          "minor_axis",
+          "axis_ratio",
+          "contrast",
+          "dissimilarity",
+          "homogeneity",
+          "energy",
+          "asm",
+          "correlation",
+          "joint_entropy",
+          "max_probability"
+        ],
+        "frames": [
+          "mean_mean",
+          "median_mean",
+          "std_mean",
+          "minimum_mean",
+          "maximum_mean",
+          "skewness_mean",
+          "kurtosis_mean",
+          "entropy_mean",
+          "area_mean",
+          "perimeter_mean",
+          "circularity_mean",
+          "eccentricity_mean",
+          "solidity_mean",
+          "major_axis_mean",
+          "minor_axis_mean",
+          "axis_ratio_mean",
+          "contrast_mean",
+          "dissimilarity_mean",
+          "homogeneity_mean",
+          "energy_mean",
+          "asm_mean",
+          "correlation_mean",
+          "joint_entropy_mean",
+          "max_probability_mean",
+          "mean_std",
+          "median_std",
+          "std_std",
+          "minimum_std",
+          "maximum_std",
+          "skewness_std",
+          "kurtosis_std",
+          "entropy_std",
+          "area_std",
+          "perimeter_std",
+          "circularity_std",
+          "eccentricity_std",
+          "solidity_std",
+          "major_axis_std",
+          "minor_axis_std",
+          "axis_ratio_std",
+          "contrast_std",
+          "dissimilarity_std",
+          "homogeneity_std",
+          "energy_std",
+          "asm_std",
+          "correlation_std",
+          "joint_entropy_std",
+          "max_probability_std",
+          "mean_median",
+          "median_median",
+          "std_median",
+          "maximum_median",
+          "skewness_median",
+          "kurtosis_median",
+          "entropy_median",
+          "area_median",
+          "perimeter_median",
+          "circularity_median",
+          "eccentricity_median",
+          "solidity_median",
+          "major_axis_median",
+          "minor_axis_median",
+          "axis_ratio_median",
+          "contrast_median",
+          "dissimilarity_median",
+          "homogeneity_median",
+          "energy_median",
+          "asm_median",
+          "correlation_median",
+          "joint_entropy_median",
+          "max_probability_median"
+        ]
+      }
+    }
+  },
+  "decisions": {
+    "distance": "euclidean",
+    "ties": "0",
+    "vote_tie": "smaller mean distance then 0",
+    "no_decision": -1,
+    "positive": 1,
+    "D12": "validation frame balanced accuracy then smallest dimension"
+  },
+  "models": {
+    "A": {
+      "D15_transform": {
+        "median": {
+          "area": 86.0,
+          "perimeter": 48.7695526217005,
+          "circularity": 0.544468797508166,
+          "eccentricity": 0.753064687668678,
+          "solidity": 0.818495778971604,
+          "major_axis": 18.0515947134677,
+          "minor_axis": 9.34953556177082,
+          "axis_ratio": 1.51988045210499,
+          "D15_contrast": 81.868755430897,
+          "D15_dissimilarity": 7.05090531561462,
+          "D15_homogeneity": 0.17716827469156,
+          "D15_energy": 0.152499953850452,
+          "D15_asm": 0.0232653442789845,
+          "D15_correlation": -0.0270548544398951,
+          "D15_joint_entropy": 5.71637941308468,
+          "D15_max_probability": 0.0515504425986866
+        },
+        "mean": {
+          "area": 1105.4387114387114,
+          "perimeter": 153.80450418531223,
+          "circularity": 0.5949600626304598,
+          "eccentricity": 0.708561326577469,
+          "solidity": 0.7931410728864119,
+          "major_axis": 35.279984060034565,
+          "minor_axis": 26.082201436951088,
+          "axis_ratio": 1.7389459475112918,
+          "D15_contrast": 85.84656861525235,
+          "D15_dissimilarity": 6.984621958428653,
+          "D15_homogeneity": 0.17546957313026354,
+          "D15_energy": 0.1504983742030533,
+          "D15_asm": 0.02639927845687888,
+          "D15_correlation": 0.028884539765281953,
+          "D15_joint_entropy": 6.038429815143328,
+          "D15_max_probability": 0.05472716286377577
+        },
+        "scale": {
+          "area": 1567.313172405581,
+          "perimeter": 169.1225193905719,
+          "circularity": 0.32042464009317817,
+          "eccentricity": 0.197057408590852,
+          "solidity": 0.1325488847715736,
+          "major_axis": 29.688711846154945,
+          "minor_axis": 25.54420727007251,
+          "axis_ratio": 0.6822761217314436,
+          "D15_contrast": 52.21118611919268,
+          "D15_dissimilarity": 2.37513009863938,
+          "D15_homogeneity": 0.04453585253273418,
+          "D15_energy": 0.06044216111957636,
+          "D15_asm": 0.0195225883754793,
+          "D15_correlation": 0.19692955525560282,
+          "D15_joint_entropy": 1.3647349800951512,
+          "D15_max_probability": 0.03557436519505269
+        },
+        "constant_count": 0
+      },
+      "D01": {
+        "features": [
+          "mean",
+          "median",
+          "std",
+          "minimum",
+          "maximum",
+          "skewness",
+          "kurtosis",
+          "entropy"
+        ],
+        "centres": [
+          [
+            1.0961396542656474,
+            1.0791008819062302,
+            0.9360620550213532,
+            0.8509903154699063,
+            0.9962707229971178,
+            -0.07955689609062264,
+            -0.10799404318494508,
+            0.8516375017086485
+          ],
+          [
+            -0.48214633377486626,
+            -0.47465168508375477,
+            -0.4117348425978359,
+            -0.37431531564890946,
+            -0.4382181364126474,
+            0.03499377622854012,
+            0.047502096825453415,
+            -0.37459998601099737
+          ]
+        ]
+      },
+      "D02": {
+        "features": [
+          "area",
+          "perimeter",
+          "circularity",
+          "eccentricity",
+          "solidity",
+          "major_axis",
+          "minor_axis",
+          "axis_ratio"
+        ],
+        "centres": [
+          [
+            0.4759059908204194,
+            0.5506494317579425,
+            -0.4073499722051235,
+            -0.45770198118452166,
+            0.16097586439228984,
+            0.5414288911399842,
+            0.5902779389365549,
+            -0.3623533093339992
+          ],
+          [
+            -0.20933129077360424,
+            -0.2422078278840949,
+            0.17917634390626305,
+            0.20132410257290853,
+            -0.07080660072915511,
+            -0.2381520948056768,
+            -0.25963876323506485,
+            0.15938417969526142
+          ]
+        ]
+      },
+      "D03": {
+        "features": [
+          "contrast",
+          "dissimilarity",
+          "homogeneity",
+          "energy",
+          "asm",
+          "correlation",
+          "joint_entropy",
+          "max_probability"
+        ],
+        "centres": [
+          [
+            0.9320588275503693,
+            1.1308564238450474,
+            -1.2012504100385593,
+            -1.0569939409889206,
+            -0.9737157393656646,
+            0.5524711519713799,
+            1.0557134546301434,
+            -0.9849228980808198
+          ],
+          [
+            -0.40997398900505627,
+            -0.4974167996393905,
+            0.5283801921513951,
+            0.46492775942083364,
+            0.4282971353577748,
+            -0.24300912698741117,
+            -0.4643645266238712,
+            0.4332266992737566
+          ]
+        ]
+      },
+      "D04": {
+        "features": [
+          "mean",
+          "median",
+          "std",
+          "minimum",
+          "maximum",
+          "skewness",
+          "kurtosis",
+          "entropy",
+          "area",
+          "perimeter",
+          "circularity",
+          "eccentricity",
+          "solidity",
+          "major_axis",
+          "minor_axis",
+          "axis_ratio"
+        ],
+        "centres": [
+          [
+            1.0961396542656474,
+            1.0791008819062302,
+            0.9360620550213532,
+            0.8509903154699063,
+            0.9962707229971178,
+            -0.07955689609062264,
+            -0.10799404318494508,
+            0.8516375017086485,
+            0.4759059908204194,
+            0.5506494317579425,
+            -0.4073499722051235,
+            -0.45770198118452166,
+            0.16097586439228984,
+            0.5414288911399842,
+            0.5902779389365549,
+            -0.3623533093339992
+          ],
+          [
+            -0.48214633377486626,
+            -0.47465168508375477,
+            -0.4117348425978359,
+            -0.37431531564890946,
+            -0.4382181364126474,
+            0.03499377622854012,
+            0.047502096825453415,
+            -0.37459998601099737,
+            -0.20933129077360424,
+            -0.2422078278840949,
+            0.17917634390626305,
+            0.20132410257290853,
+            -0.07080660072915511,
+            -0.2381520948056768,
+            -0.25963876323506485,
+            0.15938417969526142
+          ]
+        ]
+      },
+      "D05": {
+        "features": [
+          "mean",
+          "median",
+          "std",
+          "minimum",
+          "maximum",
+          "skewness",
+          "kurtosis",
+          "entropy",
+          "contrast",
+          "dissimilarity",
+          "homogeneity",
+          "energy",
+          "asm",
+          "correlation",
+          "joint_entropy",
+          "max_probability"
+        ],
+        "centres": [
+          [
+            1.0961396542656474,
+            1.0791008819062302,
+            0.9360620550213532,
+            0.8509903154699063,
+            0.9962707229971178,
+            -0.07955689609062264,
+            -0.10799404318494508,
+            0.8516375017086485,
+            0.9320588275503693,
+            1.1308564238450474,
+            -1.2012504100385593,
+            -1.0569939409889206,
+            -0.9737157393656646,
+            0.5524711519713799,
+            1.0557134546301434,
+            -0.9849228980808198
+          ],
+          [
+            -0.48214633377486626,
+            -0.47465168508375477,
+            -0.4117348425978359,
+            -0.37431531564890946,
+            -0.4382181364126474,
+            0.03499377622854012,
+            0.047502096825453415,
+            -0.37459998601099737,
+            -0.40997398900505627,
+            -0.4974167996393905,
+            0.5283801921513951,
+            0.46492775942083364,
+            0.4282971353577748,
+            -0.24300912698741117,
+            -0.4643645266238712,
+            0.4332266992737566
+          ]
+        ]
+      },
+      "D06": {
+        "features": [
+          "area",
+          "perimeter",
+          "circularity",
+          "eccentricity",
+          "solidity",
+          "major_axis",
+          "minor_axis",
+          "axis_ratio",
+          "contrast",
+          "dissimilarity",
+          "homogeneity",
+          "energy",
+          "asm",
+          "correlation",
+          "joint_entropy",
+          "max_probability"
+        ],
+        "centres": [
+          [
+            0.4759059908204194,
+            0.5506494317579425,
+            -0.4073499722051235,
+            -0.45770198118452166,
+            0.16097586439228984,
+            0.5414288911399842,
+            0.5902779389365549,
+            -0.3623533093339992,
+            0.9320588275503693,
+            1.1308564238450474,
+            -1.2012504100385593,
+            -1.0569939409889206,
+            -0.9737157393656646,
+            0.5524711519713799,
+            1.0557134546301434,
+            -0.9849228980808198
+          ],
+          [
+            -0.20933129077360424,
+            -0.2422078278840949,
+            0.17917634390626305,
+            0.20132410257290853,
+            -0.07080660072915511,
+            -0.2381520948056768,
+            -0.25963876323506485,
+            0.15938417969526142,
+            -0.40997398900505627,
+            -0.4974167996393905,
+            0.5283801921513951,
+            0.46492775942083364,
+            0.4282971353577748,
+            -0.24300912698741117,
+            -0.4643645266238712,
+            0.4332266992737566
+          ]
+        ]
+      },
+      "D07": {
+        "features": [
+          "mean",
+          "median",
+          "std",
+          "minimum",
+          "maximum",
+          "skewness",
+          "kurtosis",
+          "entropy",
+          "area",
+          "perimeter",
+          "circularity",
+          "eccentricity",
+          "solidity",
+          "major_axis",
+          "minor_axis",
+          "axis_ratio",
+          "contrast",
+          "dissimilarity",
+          "homogeneity",
+          "energy",
+          "asm",
+          "correlation",
+          "joint_entropy",
+          "max_probability"
+        ],
+        "centres": [
+          [
+            1.0961396542656474,
+            1.0791008819062302,
+            0.9360620550213532,
+            0.8509903154699063,
+            0.9962707229971178,
+            -0.07955689609062264,
+            -0.10799404318494508,
+            0.8516375017086485,
+            0.4759059908204194,
+            0.5506494317579425,
+            -0.4073499722051235,
+            -0.45770198118452166,
+            0.16097586439228984,
+            0.5414288911399842,
+            0.5902779389365549,
+            -0.3623533093339992,
+            0.9320588275503693,
+            1.1308564238450474,
+            -1.2012504100385593,
+            -1.0569939409889206,
+            -0.9737157393656646,
+            0.5524711519713799,
+            1.0557134546301434,
+            -0.9849228980808198
+          ],
+          [
+            -0.48214633377486626,
+            -0.47465168508375477,
+            -0.4117348425978359,
+            -0.37431531564890946,
+            -0.4382181364126474,
+            0.03499377622854012,
+            0.047502096825453415,
+            -0.37459998601099737,
+            -0.20933129077360424,
+            -0.2422078278840949,
+            0.17917634390626305,
+            0.20132410257290853,
+            -0.07080660072915511,
+            -0.2381520948056768,
+            -0.25963876323506485,
+            0.15938417969526142,
+            -0.40997398900505627,
+            -0.4974167996393905,
+            0.5283801921513951,
+            0.46492775942083364,
+            0.4282971353577748,
+            -0.24300912698741117,
+            -0.4643645266238712,
+            0.4332266992737566
+          ]
+        ]
+      },
+      "D08": {
+        "features": [
+          "homogeneity",
+          "mean",
+          "maximum",
+          "minimum",
+          "minor_axis",
+          "correlation",
+          "eccentricity",
+          "circularity",
+          "solidity",
+          "kurtosis"
+        ],
+        "centres": [
+          [
+            -1.2012504100385593,
+            1.0961396542656474,
+            0.9962707229971178,
+            0.8509903154699063,
+            0.5902779389365549,
+            0.5524711519713799,
+            -0.45770198118452166,
+            -0.4073499722051235,
+            0.16097586439228984,
+            -0.10799404318494508
+          ],
+          [
+            0.5283801921513951,
+            -0.48214633377486626,
+            -0.4382181364126474,
+            -0.37431531564890946,
+            -0.25963876323506485,
+            -0.24300912698741117,
+            0.20132410257290853,
+            0.17917634390626305,
+            -0.07080660072915511,
+            0.047502096825453415
+          ]
+        ]
+      },
+      "D09": {
+        "features": [
+          "homogeneity",
+          "mean",
+          "maximum",
+          "minimum",
+          "minor_axis"
+        ],
+        "centres": [
+          [
+            -1.2012504100385593,
+            1.0961396542656474,
+            0.9962707229971178,
+            0.8509903154699063,
+            0.5902779389365549
+          ],
+          [
+            0.5283801921513951,
+            -0.48214633377486626,
+            -0.4382181364126474,
+            -0.37431531564890946,
+            -0.25963876323506485
+          ]
+        ]
+      },
+      "D10": {
+        "features": [
+          "homogeneity",
+          "mean",
+          "maximum"
+        ],
+        "centres": [
+          [
+            -1.2012504100385593,
+            1.0961396542656474,
+            0.9962707229971178
+          ],
+          [
+            0.5283801921513951,
+            -0.48214633377486626,
+            -0.4382181364126474
+          ]
+        ]
+      },
+      "D11": {
+        "features": [
+          "homogeneity"
+        ],
+        "centres": [
+          [
+            -1.2012504100385593
+          ],
+          [
+            0.5283801921513951
+          ]
+        ],
+        "threshold_z": -0.3364351089435821,
+        "high_class": 1
+      },
+      "D13": {
+        "features": [
+          "mean_mean",
+          "median_mean",
+          "std_mean",
+          "minimum_mean",
+          "maximum_mean",
+          "skewness_mean",
+          "kurtosis_mean",
+          "entropy_mean",
+          "area_mean",
+          "perimeter_mean",
+          "circularity_mean",
+          "eccentricity_mean",
+          "solidity_mean",
+          "major_axis_mean",
+          "minor_axis_mean",
+          "axis_ratio_mean",
+          "contrast_mean",
+          "dissimilarity_mean",
+          "homogeneity_mean",
+          "energy_mean",
+          "asm_mean",
+          "correlation_mean",
+          "joint_entropy_mean",
+          "max_probability_mean",
+          "mean_std",
+          "median_std",
+          "std_std",
+          "minimum_std",
+          "maximum_std",
+          "skewness_std",
+          "kurtosis_std",
+          "entropy_std",
+          "area_std",
+          "perimeter_std",
+          "circularity_std",
+          "eccentricity_std",
+          "solidity_std",
+          "major_axis_std",
+          "minor_axis_std",
+          "axis_ratio_std",
+          "contrast_std",
+          "dissimilarity_std",
+          "homogeneity_std",
+          "energy_std",
+          "asm_std",
+          "correlation_std",
+          "joint_entropy_std",
+          "max_probability_std",
+          "mean_median",
+          "median_median",
+          "std_median",
+          "minimum_median",
+          "maximum_median",
+          "skewness_median",
+          "kurtosis_median",
+          "entropy_median",
+          "area_median",
+          "perimeter_median",
+          "circularity_median",
+          "eccentricity_median",
+          "solidity_median",
+          "major_axis_median",
+          "minor_axis_median",
+          "axis_ratio_median",
+          "contrast_median",
+          "dissimilarity_median",
+          "homogeneity_median",
+          "energy_median",
+          "asm_median",
+          "correlation_median",
+          "joint_entropy_median",
+          "max_probability_median"
+        ],
+        "centres": [
+          [
+            0.9954779207517559,
+            0.995954905672932,
+            0.9880196966325048,
+            0.8932705410075106,
+            0.9896900664049053,
+            -0.4081744188984032,
+            -0.41110754646265424,
+            0.9835912894353743,
+            0.8979827927757973,
+            0.8856841390381031,
+            -0.874150210625711,
+            -0.8913431164820238,
+            0.706842608489563,
+            0.8971047926590421,
+            0.9030102895381372,
+            -0.8368394315973822,
+            0.9800494356435836,
+            0.9908096788194729,
+            -0.994268614261751,
+            -0.991794104156676,
+            -0.9915265320172977,
+            0.9529051567832886,
+            0.9892418379579259,
+            -0.9900879145554361,
+            0.987482155321377,
+            0.9942294745384155,
+            0.8883953433077915,
+            0.8552555423408855,
+            0.9430056923228359,
+            -0.4248720281515506,
+            -0.24232931517001458,
+            0.8790836786707259,
+            -0.014823579347689178,
+            -0.07866924724126893,
+            -0.36642628080575457,
+            0.05247503862672354,
+            0.08569885508769831,
+            -0.35525839131986864,
+            0.006580107909650669,
+            -0.5167995778845049,
+            0.8482239704642406,
+            0.8762379483108651,
+            -0.2527445186366527,
+            -0.8831765227153592,
+            -0.9595864673737925,
+            0.5921361987579252,
+            0.8346368290058124,
+            -0.9659047442796567,
+            0.9804849354880933,
+            0.980601163298668,
+            0.9780274417486079,
+            0.8495125369975356,
+            0.9770019998904873,
+            -0.4399551947950286,
+            -0.3723012026321549,
+            0.9779109631371463,
+            0.8302845510291813,
+            0.914700660526139,
+            -0.8920632138519883,
+            -0.8996693644371463,
+            0.8128870397433392,
+            0.9232165162987876,
+            0.8805363484076434,
+            -0.9223678986189204,
+            0.9867588561173327,
+            0.9928280630962074,
+            -0.9947007696982454,
+            -0.9929503157305806,
+            -0.9932590642451009,
+            0.9268728259992307,
+            0.9863261842688406,
+            -0.9910058518415837
+          ],
+          [
+            -0.9954779207517559,
+            -0.9959549056729327,
+            -0.9880196966325046,
+            -0.893270541007511,
+            -0.9896900664049062,
+            0.40817441889840533,
+            0.4111075464626542,
+            -0.9835912894353768,
+            -0.8979827927757968,
+            -0.8856841390381032,
+            0.8741502106257106,
+            0.8913431164820261,
+            -0.7068426084895593,
+            -0.8971047926590433,
+            -0.9030102895381367,
+            0.8368394315973836,
+            -0.9800494356435838,
+            -0.9908096788194739,
+            0.9942686142617516,
+            0.9917941041566759,
+            0.9915265320172977,
+            -0.9529051567832888,
+            -0.9892418379579259,
+            0.990087914555436,
+            -0.9874821553213772,
+            -0.9942294745384151,
+            -0.8883953433077916,
+            -0.8552555423408859,
+            -0.9430056923228353,
+            0.4248720281515531,
+            0.24232931517001452,
+            -0.8790836786707249,
+            0.01482357934768397,
+            0.07866924724126875,
+            0.36642628080575573,
+            -0.052475038626722745,
+            -0.08569885508769312,
+            0.3552583913198701,
+            -0.006580107909650635,
+            0.5167995778845045,
+            -0.8482239704642407,
+            -0.876237948310865,
+            0.2527445186366507,
+            0.8831765227153604,
+            0.9595864673737925,
+            -0.5921361987579266,
+            -0.8346368290058144,
+            0.9659047442796573,
+            -0.9804849354880933,
+            -0.9806011632986681,
+            -0.9780274417486079,
+            -0.8495125369975355,
+            -0.9770019998904873,
+            0.43995519479502815,
+            0.372301202632155,
+            -0.977910963137144,
+            -0.8302845510291814,
+            -0.9147006605261387,
+            0.8920632138519893,
+            0.8996693644371475,
+            -0.8128870397433406,
+            -0.9232165162987876,
+            -0.8805363484076438,
+            0.9223678986189223,
+            -0.9867588561173324,
+            -0.9928280630962067,
+            0.9947007696982468,
+            0.9929503157305806,
+            0.9932590642451015,
+            -0.9268728259992306,
+            -0.9863261842688399,
+            0.9910058518415841
+          ]
+        ]
+      },
+      "D14": {
+        "features": [
+          "median_mean",
+          "asm_median",
+          "maximum_median",
+          "max_probability_std",
+          "maximum_std",
+          "correlation_median",
+          "major_axis_median",
+          "axis_ratio_median",
+          "minimum_mean",
+          "dissimilarity_std"
+        ],
+        "centres": [
+          [
+            0.995954905672932,
+            -0.9932590642451009,
+            0.9770019998904873,
+            -0.9659047442796567,
+            0.9430056923228359,
+            0.9268728259992307,
+            0.9232165162987876,
+            -0.9223678986189204,
+            0.8932705410075106,
+            0.8762379483108651
+          ],
+          [
+            -0.9959549056729327,
+            0.9932590642451015,
+            -0.9770019998904873,
+            0.9659047442796573,
+            -0.9430056923228353,
+            -0.9268728259992306,
+            -0.9232165162987876,
+            0.9223678986189223,
+            -0.893270541007511,
+            -0.876237948310865
+          ]
+        ]
+      },
+      "D15": {
+        "features": [
+          "area",
+          "perimeter",
+          "circularity",
+          "eccentricity",
+          "solidity",
+          "major_axis",
+          "minor_axis",
+          "axis_ratio",
+          "D15_contrast",
+          "D15_dissimilarity",
+          "D15_homogeneity",
+          "D15_energy",
+          "D15_asm",
+          "D15_correlation",
+          "D15_joint_entropy",
+          "D15_max_probability"
+        ],
+        "centres": [
+          [
+            0.4759059908204194,
+            0.5506494317579425,
+            -0.4073499722051235,
+            -0.45770198118452166,
+            0.16097586439228984,
+            0.5414288911399842,
+            0.590277938936555,
+            -0.3623533093339992,
+            -0.5006009087076627,
+            -0.49788369150564094,
+            0.14473067036120482,
+            -0.7143014816278833,
+            -0.6412009883645858,
+            0.5580851064854001,
+            0.7526847151942289,
+            -0.6467470711891077
+          ],
+          [
+            -0.20933129077360424,
+            -0.2422078278840949,
+            0.17917634390626302,
+            0.20132410257290853,
+            -0.07080660072915511,
+            -0.2381520948056768,
+            -0.25963876323506485,
+            0.15938417969526145,
+            0.22019356008013902,
+            0.21899836902311803,
+            -0.06366101420369118,
+            0.3141915715179255,
+            0.2820376988914984,
+            -0.24547847254605454,
+            -0.33107476269746205,
+            0.28447719051124687
+          ]
+        ]
+      },
+      "D12": {
+        "source": "D10"
+      },
+      "D16": {
+        "source": "D15"
+      }
+    },
+    "B": {
+      "D15_transform": {
+        "median": {
+          "area": 2976.0,
+          "perimeter": 206.066017177982,
+          "circularity": 0.887746396450071,
+          "eccentricity": 0.539412352554529,
+          "solidity": 0.979398851739277,
+          "major_axis": 67.5031052214,
+          "minor_axis": 57.2673739159916,
+          "axis_ratio": 1.18758956590363,
+          "D15_contrast": 36.0233343642918,
+          "D15_dissimilarity": 4.66500639614254,
+          "D15_homogeneity": 0.222474522410283,
+          "D15_energy": 0.105180997154169,
+          "D15_asm": 0.0110632767188681,
+          "D15_correlation": 0.240786244695789,
+          "D15_joint_entropy": 6.94366663659429,
+          "D15_max_probability": 0.0281687697128359
+        },
+        "mean": {
+          "area": 3077.5837583366024,
+          "perimeter": 205.1947698677516,
+          "circularity": 0.8522017394777963,
+          "eccentricity": 0.5541254936032932,
+          "solidity": 0.9634248150838045,
+          "major_axis": 67.31220967241947,
+          "minor_axis": 54.77547920978916,
+          "axis_ratio": 1.30395271502133,
+          "D15_contrast": 41.3038098834904,
+          "D15_dissimilarity": 4.791448249387916,
+          "D15_homogeneity": 0.23278314627206556,
+          "D15_energy": 0.1288602986593397,
+          "D15_asm": 0.021598446810599286,
+          "D15_correlation": 0.2529002926595566,
+          "D15_joint_entropy": 6.673272150775643,
+          "D15_max_probability": 0.04278939595772678
+        },
+        "scale": {
+          "area": 1372.6062093515425,
+          "perimeter": 59.01578686094827,
+          "circularity": 0.11146052488001842,
+          "eccentricity": 0.16172845397098112,
+          "solidity": 0.05272556290839938,
+          "major_axis": 19.221017803290643,
+          "minor_axis": 15.951194027101902,
+          "axis_ratio": 0.415903632131973,
+          "D15_contrast": 27.24130177896778,
+          "D15_dissimilarity": 1.2261661607472745,
+          "D15_homogeneity": 0.04090893187825979,
+          "D15_energy": 0.07060089129933095,
+          "D15_asm": 0.027799068345001114,
+          "D15_correlation": 0.1767300838479308,
+          "D15_joint_entropy": 1.3646944207061407,
+          "D15_max_probability": 0.04453691069395051
+        },
+        "constant_count": 0
+      },
+      "D01": {
+        "features": [
+          "mean",
+          "median",
+          "std",
+          "minimum",
+          "maximum",
+          "skewness",
+          "kurtosis",
+          "entropy"
+        ],
+        "centres": [
+          [
+            0.6324751088050857,
+            0.6236966913200236,
+            0.6508828116900173,
+            0.10246621895359752,
+            0.6391347300913185,
+            -0.5092216298197654,
+            -0.33006321516634757,
+            0.5665023469575211
+          ],
+          [
+            -0.464245334966454,
+            -0.45780185709816695,
+            -0.4777568393289312,
+            -0.07521159881015758,
+            -0.46913358759764107,
+            0.37377560447314734,
+            0.24227089058808768,
+            -0.4158204301817449
+          ]
+        ]
+      },
+      "D02": {
+        "features": [
+          "area",
+          "perimeter",
+          "circularity",
+          "eccentricity",
+          "solidity",
+          "major_axis",
+          "minor_axis",
+          "axis_ratio"
+        ],
+        "centres": [
+          [
+            0.06736953984103186,
+            0.06923365685927711,
+            0.15073773581295843,
+            -0.11866658635428572,
+            0.20656056367383527,
+            0.06599167628596814,
+            0.1318230642600831,
+            -0.08130399383135126
+          ],
+          [
+            -0.04945015883569595,
+            -0.0508184460892243,
+            -0.11064354894025852,
+            0.08710288889542472,
+            -0.15161826408439816,
+            -0.048438788239835384,
+            -0.09675992267797909,
+            0.05967823764899845
+          ]
+        ]
+      },
+      "D03": {
+        "features": [
+          "contrast",
+          "dissimilarity",
+          "homogeneity",
+          "energy",
+          "asm",
+          "correlation",
+          "joint_entropy",
+          "max_probability"
+        ],
+        "centres": [
+          [
+            0.5785788013586406,
+            0.706818886791591,
+            -0.692450542315306,
+            -0.5830139388201474,
+            -0.47797985096689594,
+            0.5610179433981917,
+            0.6842591489763719,
+            -0.509283103192983
+          ],
+          [
+            -0.42468471201766883,
+            -0.5188146794885217,
+            0.5082681191552471,
+            0.42794016325642115,
+            0.3508437137369255,
+            -0.41179480335146157,
+            -0.502255524996942,
+            0.3738207267654618
+          ]
+        ]
+      },
+      "D04": {
+        "features": [
+          "mean",
+          "median",
+          "std",
+          "minimum",
+          "maximum",
+          "skewness",
+          "kurtosis",
+          "entropy",
+          "area",
+          "perimeter",
+          "circularity",
+          "eccentricity",
+          "solidity",
+          "major_axis",
+          "minor_axis",
+          "axis_ratio"
+        ],
+        "centres": [
+          [
+            0.6324751088050857,
+            0.6236966913200236,
+            0.6508828116900173,
+            0.10246621895359752,
+            0.6391347300913185,
+            -0.5092216298197654,
+            -0.33006321516634757,
+            0.5665023469575211,
+            0.06736953984103186,
+            0.06923365685927711,
+            0.15073773581295843,
+            -0.11866658635428572,
+            0.20656056367383527,
+            0.06599167628596814,
+            0.1318230642600831,
+            -0.08130399383135126
+          ],
+          [
+            -0.464245334966454,
+            -0.45780185709816695,
+            -0.4777568393289312,
+            -0.07521159881015758,
+            -0.46913358759764107,
+            0.37377560447314734,
+            0.24227089058808768,
+            -0.4158204301817449,
+            -0.04945015883569595,
+            -0.0508184460892243,
+            -0.11064354894025852,
+            0.08710288889542472,
+            -0.15161826408439816,
+            -0.048438788239835384,
+            -0.09675992267797909,
+            0.05967823764899845
+          ]
+        ]
+      },
+      "D05": {
+        "features": [
+          "mean",
+          "median",
+          "std",
+          "minimum",
+          "maximum",
+          "skewness",
+          "kurtosis",
+          "entropy",
+          "contrast",
+          "dissimilarity",
+          "homogeneity",
+          "energy",
+          "asm",
+          "correlation",
+          "joint_entropy",
+          "max_probability"
+        ],
+        "centres": [
+          [
+            0.6324751088050857,
+            0.6236966913200236,
+            0.6508828116900173,
+            0.10246621895359752,
+            0.6391347300913185,
+            -0.5092216298197654,
+            -0.33006321516634757,
+            0.5665023469575211,
+            0.5785788013586406,
+            0.706818886791591,
+            -0.692450542315306,
+            -0.5830139388201474,
+            -0.47797985096689594,
+            0.5610179433981917,
+            0.6842591489763719,
+            -0.509283103192983
+          ],
+          [
+            -0.464245334966454,
+            -0.45780185709816695,
+            -0.4777568393289312,
+            -0.07521159881015758,
+            -0.46913358759764107,
+            0.37377560447314734,
+            0.24227089058808768,
+            -0.4158204301817449,
+            -0.42468471201766883,
+            -0.5188146794885217,
+            0.5082681191552471,
+            0.42794016325642115,
+            0.3508437137369255,
+            -0.41179480335146157,
+            -0.502255524996942,
+            0.3738207267654618
+          ]
+        ]
+      },
+      "D06": {
+        "features": [
+          "area",
+          "perimeter",
+          "circularity",
+          "eccentricity",
+          "solidity",
+          "major_axis",
+          "minor_axis",
+          "axis_ratio",
+          "contrast",
+          "dissimilarity",
+          "homogeneity",
+          "energy",
+          "asm",
+          "correlation",
+          "joint_entropy",
+          "max_probability"
+        ],
+        "centres": [
+          [
+            0.06736953984103186,
+            0.06923365685927711,
+            0.15073773581295843,
+            -0.11866658635428572,
+            0.20656056367383527,
+            0.06599167628596814,
+            0.1318230642600831,
+            -0.08130399383135126,
+            0.5785788013586406,
+            0.706818886791591,
+            -0.692450542315306,
+            -0.5830139388201474,
+            -0.47797985096689594,
+            0.5610179433981917,
+            0.6842591489763719,
+            -0.509283103192983
+          ],
+          [
+            -0.04945015883569595,
+            -0.0508184460892243,
+            -0.11064354894025852,
+            0.08710288889542472,
+            -0.15161826408439816,
+            -0.048438788239835384,
+            -0.09675992267797909,
+            0.05967823764899845,
+            -0.42468471201766883,
+            -0.5188146794885217,
+            0.5082681191552471,
+            0.42794016325642115,
+            0.3508437137369255,
+            -0.41179480335146157,
+            -0.502255524996942,
+            0.3738207267654618
+          ]
+        ]
+      },
+      "D07": {
+        "features": [
+          "mean",
+          "median",
+          "std",
+          "minimum",
+          "maximum",
+          "skewness",
+          "kurtosis",
+          "entropy",
+          "area",
+          "perimeter",
+          "circularity",
+          "eccentricity",
+          "solidity",
+          "major_axis",
+          "minor_axis",
+          "axis_ratio",
+          "contrast",
+          "dissimilarity",
+          "homogeneity",
+          "energy",
+          "asm",
+          "correlation",
+          "joint_entropy",
+          "max_probability"
+        ],
+        "centres": [
+          [
+            0.6324751088050857,
+            0.6236966913200236,
+            0.6508828116900173,
+            0.10246621895359752,
+            0.6391347300913185,
+            -0.5092216298197654,
+            -0.33006321516634757,
+            0.5665023469575211,
+            0.06736953984103186,
+            0.06923365685927711,
+            0.15073773581295843,
+            -0.11866658635428572,
+            0.20656056367383527,
+            0.06599167628596814,
+            0.1318230642600831,
+            -0.08130399383135126,
+            0.5785788013586406,
+            0.706818886791591,
+            -0.692450542315306,
+            -0.5830139388201474,
+            -0.47797985096689594,
+            0.5610179433981917,
+            0.6842591489763719,
+            -0.509283103192983
+          ],
+          [
+            -0.464245334966454,
+            -0.45780185709816695,
+            -0.4777568393289312,
+            -0.07521159881015758,
+            -0.46913358759764107,
+            0.37377560447314734,
+            0.24227089058808768,
+            -0.4158204301817449,
+            -0.04945015883569595,
+            -0.0508184460892243,
+            -0.11064354894025852,
+            0.08710288889542472,
+            -0.15161826408439816,
+            -0.048438788239835384,
+            -0.09675992267797909,
+            0.05967823764899845,
+            -0.42468471201766883,
+            -0.5188146794885217,
+            0.5082681191552471,
+            0.42794016325642115,
+            0.3508437137369255,
+            -0.41179480335146157,
+            -0.502255524996942,
+            0.3738207267654618
+          ]
+        ]
+      },
+      "D08": {
+        "features": [
+          "homogeneity",
+          "skewness",
+          "kurtosis",
+          "solidity",
+          "circularity",
+          "minor_axis",
+          "eccentricity",
+          "minimum",
+          "perimeter",
+          "major_axis"
+        ],
+        "centres": [
+          [
+            -0.692450542315306,
+            -0.5092216298197654,
+            -0.33006321516634757,
+            0.20656056367383527,
+            0.15073773581295843,
+            0.1318230642600831,
+            -0.11866658635428572,
+            0.10246621895359752,
+            0.06923365685927711,
+            0.06599167628596814
+          ],
+          [
+            0.5082681191552471,
+            0.37377560447314734,
+            0.24227089058808768,
+            -0.15161826408439816,
+            -0.11064354894025852,
+            -0.09675992267797909,
+            0.08710288889542472,
+            -0.07521159881015758,
+            -0.0508184460892243,
+            -0.048438788239835384
+          ]
+        ]
+      },
+      "D09": {
+        "features": [
+          "homogeneity",
+          "skewness",
+          "kurtosis",
+          "solidity",
+          "circularity"
+        ],
+        "centres": [
+          [
+            -0.692450542315306,
+            -0.5092216298197654,
+            -0.33006321516634757,
+            0.20656056367383527,
+            0.15073773581295843
+          ],
+          [
+            0.5082681191552471,
+            0.37377560447314734,
+            0.24227089058808768,
+            -0.15161826408439816,
+            -0.11064354894025852
+          ]
+        ]
+      },
+      "D10": {
+        "features": [
+          "homogeneity",
+          "skewness",
+          "kurtosis"
+        ],
+        "centres": [
+          [
+            -0.692450542315306,
+            -0.5092216298197654,
+            -0.33006321516634757
+          ],
+          [
+            0.5082681191552471,
+            0.37377560447314734,
+            0.24227089058808768
+          ]
+        ]
+      },
+      "D11": {
+        "features": [
+          "homogeneity"
+        ],
+        "centres": [
+          [
+            -0.692450542315306
+          ],
+          [
+            0.5082681191552471
+          ]
+        ],
+        "threshold_z": -0.09209121158002948,
+        "high_class": 1
+      },
+      "D13": {
+        "features": [
+          "mean_mean",
+          "median_mean",
+          "std_mean",
+          "minimum_mean",
+          "maximum_mean",
+          "skewness_mean",
+          "kurtosis_mean",
+          "entropy_mean",
+          "area_mean",
+          "perimeter_mean",
+          "circularity_mean",
+          "eccentricity_mean",
+          "solidity_mean",
+          "major_axis_mean",
+          "minor_axis_mean",
+          "axis_ratio_mean",
+          "contrast_mean",
+          "dissimilarity_mean",
+          "homogeneity_mean",
+          "energy_mean",
+          "asm_mean",
+          "correlation_mean",
+          "joint_entropy_mean",
+          "max_probability_mean",
+          "mean_std",
+          "median_std",
+          "std_std",
+          "minimum_std",
+          "maximum_std",
+          "skewness_std",
+          "kurtosis_std",
+          "entropy_std",
+          "area_std",
+          "perimeter_std",
+          "circularity_std",
+          "eccentricity_std",
+          "solidity_std",
+          "major_axis_std",
+          "minor_axis_std",
+          "axis_ratio_std",
+          "contrast_std",
+          "dissimilarity_std",
+          "homogeneity_std",
+          "energy_std",
+          "asm_std",
+          "correlation_std",
+          "joint_entropy_std",
+          "max_probability_std",
+          "mean_median",
+          "median_median",
+          "std_median",
+          "maximum_median",
+          "skewness_median",
+          "kurtosis_median",
+          "entropy_median",
+          "area_median",
+          "perimeter_median",
+          "circularity_median",
+          "eccentricity_median",
+          "solidity_median",
+          "major_axis_median",
+          "minor_axis_median",
+          "axis_ratio_median",
+          "contrast_median",
+          "dissimilarity_median",
+          "homogeneity_median",
+          "energy_median",
+          "asm_median",
+          "correlation_median",
+          "joint_entropy_median",
+          "max_probability_median"
+        ],
+        "centres": [
+          [
+            0.9845407584061657,
+            0.9861904935662716,
+            0.9783010954939778,
+            0.3224928840029748,
+            0.9820177888548689,
+            -0.975849477401927,
+            -0.8627516820292597,
+            0.9776922749827335,
+            0.3756223508396781,
+            0.3185767921312555,
+            0.6629871987826695,
+            -0.6334661932141192,
+            0.7307531015869883,
+            0.31705569451023946,
+            0.5237931344235718,
+            -0.36802353284796746,
+            0.9532138665968072,
+            0.9829794931120243,
+            -0.9878642319792608,
+            -0.9803715924803419,
+            -0.965532530274111,
+            0.9745676791297487,
+            0.9883280181209552,
+            -0.9729708767390547,
+            0.9733402090347839,
+            0.9812252668760788,
+            0.9202203868202469,
+            0.3183913511649996,
+            0.9597277952981997,
+            0.5769758335364262,
+            -0.20512201686348386,
+            0.676813057421832,
+            -0.8488576611746458,
+            -0.7126648000427298,
+            -0.5902147746014202,
+            -0.5774634250766204,
+            -0.7005110514980624,
+            -0.7229398106311044,
+            -0.5892848688446145,
+            -0.07230671886069709,
+            0.7842163661683187,
+            0.8238084680278319,
+            -0.7107515046145142,
+            -0.9215256518860582,
+            -0.9408528686955226,
+            0.8426722391949181,
+            -0.3314545939140837,
+            -0.9350389380030626,
+            0.9759926738472059,
+            0.9748986664410906,
+            0.9822976317091441,
+            0.9776553941869931,
+            -0.962735328899746,
+            -0.9197977138413223,
+            0.9885124719394204,
+            0.5521090822639859,
+            0.258823723783155,
+            0.6330191352811658,
+            -0.8060750380251771,
+            0.5953231825092078,
+            -0.27147576603189066,
+            0.7607692165450979,
+            -0.78992394286087,
+            0.975509289398993,
+            0.98583088674058,
+            -0.9919830306951521,
+            -0.994553176589523,
+            -0.9930134509695514,
+            0.962140643110069,
+            0.9932422332856926,
+            -0.9778176107771942
+          ],
+          [
+            -0.9845407584061661,
+            -0.9861904935662718,
+            -0.9783010954939775,
+            -0.3224928840029749,
+            -0.9820177888548695,
+            0.9758494774019275,
+            0.8627516820292599,
+            -0.9776922749827319,
+            -0.3756223508396815,
+            -0.3185767921312546,
+            -0.6629871987826736,
+            0.6334661932141189,
+            -0.7307531015870027,
+            -0.3170556945102414,
+            -0.5237931344235691,
+            0.3680235328479723,
+            -0.9532138665968071,
+            -0.982979493112025,
+            0.9878642319792631,
+            0.9803715924803423,
+            0.9655325302741112,
+            -0.9745676791297478,
+            -0.988328018120955,
+            0.9729708767390554,
+            -0.973340209034785,
+            -0.9812252668760788,
+            -0.9202203868202466,
+            -0.31839135116499984,
+            -0.9597277952981997,
+            -0.5769758335364263,
+            0.20512201686348439,
+            -0.6768130574218366,
+            0.8488576611746459,
+            0.7126648000427301,
+            0.5902147746014192,
+            0.5774634250766186,
+            0.7005110514980623,
+            0.7229398106311047,
+            0.5892848688446128,
+            0.07230671886069677,
+            -0.7842163661683186,
+            -0.8238084680278315,
+            0.7107515046145143,
+            0.9215256518860591,
+            0.9408528686955223,
+            -0.8426722391949197,
+            0.3314545939140896,
+            0.9350389380030626,
+            -0.9759926738472062,
+            -0.9748986664410904,
+            -0.9822976317091442,
+            -0.9776553941869924,
+            0.9627353288997447,
+            0.9197977138413227,
+            -0.9885124719394223,
+            -0.5521090822639861,
+            -0.2588237237831628,
+            -0.6330191352811857,
+            0.8060750380251729,
+            -0.5953231825092188,
+            0.271475766031905,
+            -0.760769216545109,
+            0.7899239428608746,
+            -0.9755092893989926,
+            -0.9858308867405795,
+            0.9919830306951525,
+            0.9945531765895234,
+            0.9930134509695516,
+            -0.9621406431100684,
+            -0.9932422332856913,
+            0.9778176107771935
+          ]
+        ]
+      },
+      "D14": {
+        "features": [
+          "energy_median",
+          "homogeneity_mean",
+          "median_std",
+          "skewness_mean",
+          "skewness_median",
+          "kurtosis_median",
+          "area_std",
+          "correlation_std",
+          "eccentricity_median",
+          "minor_axis_median"
+        ],
+        "centres": [
+          [
+            -0.994553176589523,
+            -0.9878642319792608,
+            0.9812252668760788,
+            -0.975849477401927,
+            -0.962735328899746,
+            -0.9197977138413223,
+            -0.8488576611746458,
+            0.8426722391949181,
+            -0.8060750380251771,
+            0.7607692165450979
+          ],
+          [
+            0.9945531765895234,
+            0.9878642319792631,
+            -0.9812252668760788,
+            0.9758494774019275,
+            0.9627353288997447,
+            0.9197977138413227,
+            0.8488576611746459,
+            -0.8426722391949197,
+            0.8060750380251729,
+            -0.760769216545109
+          ]
+        ]
+      },
+      "D15": {
+        "features": [
+          "area",
+          "perimeter",
+          "circularity",
+          "eccentricity",
+          "solidity",
+          "major_axis",
+          "minor_axis",
+          "axis_ratio",
+          "D15_contrast",
+          "D15_dissimilarity",
+          "D15_homogeneity",
+          "D15_energy",
+          "D15_asm",
+          "D15_correlation",
+          "D15_joint_entropy",
+          "D15_max_probability"
+        ],
+        "centres": [
+          [
+            0.06736953984103186,
+            0.06923365685927714,
+            0.15073773581295846,
+            -0.11866658635428572,
+            0.20656056367383524,
+            0.06599167628596812,
+            0.13182306426008308,
+            -0.08130399383135126,
+            -0.22277491110463593,
+            -0.21489609580402155,
+            -0.27479182528077556,
+            -0.4469438703896536,
+            -0.36117266851947133,
+            0.5447894360854582,
+            0.5259723337387481,
+            -0.36502542904237567
+          ],
+          [
+            -0.049450158835695944,
+            -0.0508184460892243,
+            -0.11064354894025852,
+            0.08710288889542472,
+            -0.15161826408439816,
+            -0.04843878823983539,
+            -0.09675992267797907,
+            0.05967823764899843,
+            0.16351981570197413,
+            0.15773665807655715,
+            0.20170093842037862,
+            0.3280628817349906,
+            0.26510565260714947,
+            -0.399882858187898,
+            -0.38607084905041417,
+            0.26793363124947167
+          ]
+        ]
+      },
+      "D12": {
+        "source": "D10"
+      },
+      "D16": {
+        "source": "D15"
+      }
+    }
+  }
+}
